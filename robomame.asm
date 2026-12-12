@@ -3,8 +3,8 @@
 ;
 ; All questions, comments, corrections - please send to scott.tunstall@ntlworld.com
 ;
+; Be sure to check out my remix of Robotron here: https://github.com/ScottTunstall/Robotron2084v2
 ;
-
 
 ;
 ; Convention: 
@@ -664,12 +664,8 @@ INITIALISE_ALL_HULKS:
 0178: 26 FA       BNE   $0174                ; if we've not set up all hulks, go back to $0174 
 017A: 35 82       PULS  A,PC ;(PUL? PC=RTS)
 
-
-
-
 ;
 ; This function initialises a hulk object.
-;
 ;
 
 HULK_INITIALISE:
